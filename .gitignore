@@ -1,0 +1,161 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Database files
+*.db
+*.sqlite3
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Temporary files
+*.tmp
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Databases and chat history
+*.db
+*.sqlite3
+
+# ChromaDB generated storage
+backend/chroma_store/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+# API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Generated vector database
+backend/chroma_store/
+
+# Databases
+*.db
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Generated ChromaDB
+backend/chroma_store/
+backend/test_chroma/
+backend/test_chroma_storage/
+
+# Databases
+*.db
+*.sqlite3
+
+# Generated builds
+dist/
+build/
+
+# Mac-generated files
+__MACOSX/
+**/__MACOSX/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+# Generated project structure listing
+project_structure.txt
+
+# Mac metadata
+.DS_Store
+._*backend/Data/
+backend/Data/
